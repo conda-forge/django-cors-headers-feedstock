@@ -8,3 +8,5 @@ bot:
   automerge: true
   inspection: update-grayskull
   check_solvable: true
+conda_build_tool: rattler-build
+conda_install_tool: pixi
